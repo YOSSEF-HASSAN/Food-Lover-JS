@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Food Lover</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" alt="">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <h1>Welcome To <span class="fl"> Food Lover </span>Restaurant</h1>
+        <p>Here You Can Find Most Delicacies Food In World</p>
+        <div class="btn">
+            <a href="#">Book A Table</a>
+        </div>
+    </header>
+    <article>
+        <h1>The Food Lover History</h1>
+        <p class="exp">More Than 25+ Years Of Experience</p>
+        <div class="container">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt laudantium necessitatibus sapiente quaerat natus quo ea blanditiis quos iure delectus totam fugit aut, officia at consequatur doloremque! Officiis quia veniam assumenda quam ut, magnam, praesentium maiores consequatur autem porro id dolore est? Accusamus laborum at, ipsam numquam sapiente recusandae vero architecto alias rem quidem, aliquam officiis ullam repudiandae eaque nulla accusantium veniam minus. Voluptas omnis dolorem error ratione placeat? Temporibus, voluptate rem tempore expedita voluptas eaque quidem fuga obcaecati ea modi repellendus nam eos numquam provident ratione beatae sed praesentium quas, iste molestias ab. Quas laudantium maiores, repellendus accusamus voluptate, molestias consequatur qui reprehenderit, quae rem aut assumenda officia asperiores doloremque iste cupiditate minus ipsa odio eligendi quisquam? Temporibus, asperiores?</p>
+            <img src="images/about_img.png" alt="">
+        </div>
+        <a href="#">LEARN MORE</a>
+    </article>
+    <section class="offers">
+        <h1>Our Special Offers</h1>
+        <h3>More Than 25+ Years Of Experience</h3>
+            <div class="container">
+                <div class="box one">
+                    <img src="images/offer1.png" alt="">
+                    <h4>Quattro Pasta</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                    <h5><span class="line">$55.00</span>$18.00</h5>
+                </div>
+                <div class="box two">
+                    <img src="images/offer2.png" alt="">
+                    <h4>Vegetrian Pasta</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit?</p>
+                    <h5><span class="line">$55.00</span>$18.00</h5>
+                </div>
+                <div class="box three">
+                    <img src="images/offer3.png" alt="">
+                    <h4>Gluten-Free Pasta</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <h5><span class="line">$55.00</span>$18.00</h5>
+                </div>
+            </div>
+        <div class="btns">
+            <button id="prev"><i class="fas fa-arrow-left"></i></button>
+            <button id="next"><i class="fas fa-arrow-right"></i></button>
+        </div>
+    </section>
+    <section class="menu">
+        <h1>Our Special Menu</h1>
+        <h3>Order Two and Get Third For Free</h3>
+        <div class="menu-container">
+            <div class="menu-column">
+                <script> 
+                    let itemsr=[
+                    { 
+                        name:"lasal Cheese",
+                        price:18.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food1.png"
+                    },
+                    { 
+                        name:"Jumbo Crab Shrimp",
+                        price:24.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food2.png"
+                    },
+                    { 
+                        name:"Koktail Juice",
+                        price:12.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food3.png"
+                    },
+                    { 
+                        name:"Capo Steak",
+                        price:60.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food4.png"
+                    },
+                    { 
+                        name:"Organic Fruit Salad",
+                        price:8.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food5.png"
+                    },
+                    { 
+                        name:"Cheese Pizza",
+                        price:18.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food6.png"
+                    }]
+                    for(i=0; i<6; i++){ 
+                    document.write(`
+                    <div class="item">
+                        <img src="${itemsr[i].image}" alt="">
+                        <div class="info">
+                            <h4>${itemsr[i].name} <span>$${itemsr[i].price.toFixed(2)}</span></h4>
+                            <p>${itemsr[i].discription}</p>
+                        </div>
+                    </div>`);}
+                </script>
+            </div>
+            <div class="menu-column">
+                <script> 
+                    let itemsl=[
+                    { 
+                        name:"Kofta Meat",
+                        price:40.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food7.jpeg"
+                    },
+                    { 
+                        name:"Spanish Pies",
+                        price:14.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food8.jpeg"
+                    },
+                    { 
+                        name:"Cheese Toast",
+                        price:6.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food9.jpeg"
+                    },
+                    { 
+                        name:"Fruit Salad",
+                        price:14.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food10.jpeg"
+                    },
+                    { 
+                        name:"Chicken Shawarma",
+                        price:20.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food11.jpeg"
+                    },
+                    { 
+                        name:"Mega Cheese Pizza",
+                        price:30.00,
+                        discription:"Lorem ipsum dolor sit amet consectetur adipisicing elit",
+                        image:"images/food12.jpeg"
+                    }]
+                    for(i=0; i<6; i++){ 
+                    document.write(`
+                    <div class="item">
+                        <img src="${itemsl[i].image}" alt="">
+                        <div class="info">
+                            <h4>${itemsl[i].name} <span>$${itemsl[i].price.toFixed(2)}</span></h4>
+                            <p>${itemsl[i].discription}</p>
+                        </div>
+                    </div>`);}
+                </script>
+            </div>
+        </div>
+        <a href="#" class="menu-btn">Explore Full Menu</a>
+    </section>
+    <section class="daytime">
+        <div class="container">
+            <div class="card">
+                <img src="images/breckfastIcon.png" alt="">
+                <h3>Breakfast</h3>
+                <h5>8:00Am to 10:00Am</h5>
+            </div>
+            <div class="card">
+                <img src="images/lunchIcon.png" alt="">
+                <h3>Lunch</h3>
+                <h5>4:00Pm to 7:00Pm</h5>
+            </div>
+            <div class="card">
+                <img src="images/dinnerIcon.png" alt="">
+                <h3>Dinner</h3>
+                <h5>9:00Pm to 1:00Am</h5>
+            </div>
+            <div class="card">
+                <img src="images/dessertIcon.png" alt="">
+                <h3>Dessert</h3>
+                <h5>All Day</h5>
+            </div>
+        </div>
+    </section>
+    <section class="gallerys">
+        <h1>OUR FOOD GALLERY</h1>
+        <div class="gallery">
+            <img class="one" src="images/gallery1.jpeg" alt="">
+            <img class="two" src="images/gallery2.jpeg" alt="">
+            <img class="three" src="images/gallery3.jpeg" alt="">
+            <img class="four" src="images/gallery4.jpeg" alt="">
+            <img class="five" src="images/gallery5.jpeg" alt="">
+            <img class="six" src="images/gallery6.jpeg" alt="">
+        </div>
+        <div id="boxContainer">
+            <div id="boxItem"></div>
+            <i id="g-prev" class="fa-solid fa-circle-left fa-2x"></i>
+            <i id="g-close" class="fa-solid fa-circle-xmark fa-2x"></i>
+            <i id="g-next" class="fa-solid fa-circle-right fa-2x"></i>
+        </div>
+    </section>
+    <section class="contact">
+        <div class="container">
+            <div class="info">
+            <h3>Address</h3>
+            <h5><i class="fa-solid fa-location-dot"></i>Mansora,Beside Stadum,Egypt</h5>
+            <h5><i class="fa-solid fa-phone"></i>Phone: 123456789</h5>
+            <h5><i class="fa-regular fa-envelope"></i>support@foodlover.com</h5>
+            <h3>working Hours</h3>
+            <h5>8:00Am to 11:00Pm on Weekdays</h5>
+            <h5>11:00Am to 1:00Am on Weekends</h5>
+            <h3>Follow Us</h3>
+            <div class="icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="form">
+            <form id="contactForm">
+                <div class="inputs">
+                    <input type="text" id="name" placeholder="Name">
+                    <p class="error" id="name-error"></p>
+                    <input type="text" id="email" placeholder="Email">
+                    <p class="error" id="email-error"></p>
+                    <input type="text" id="phone" placeholder="Phone Number">
+                    <p class="error" id="phone-error"></p>
+                    <textarea id="message" placeholder="Message"></textarea>
+                    <p class="error" id="message-error"></p>
+                    <button type="submit">Send Message</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <p>Copyright&copy 2025 All Rights Reserved By Food Lover</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
